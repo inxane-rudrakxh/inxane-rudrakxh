@@ -2,7 +2,7 @@
      .github/workflows/update-profile-art.yml. Keep the card images in each row
      touching so their baked-in spacing matches the reference layout. -->
 <div align="center">
-<a href="https://rudraksh-framer.vercel.app/"><img src="./cards/hero.svg" width="100%" alt="Rudraksh Kottalwar. CSE student and full-stack developer in India. I build modern web apps, Android apps and AI-powered products with real-world impact." /></a><br>
+<a href="https://rudraksh.tech/"><img src="./cards/hero.svg" width="100%" alt="Rudraksh Kottalwar. Data Science student and full-stack developer in India. I build modern web apps, Android apps and AI-powered products with real-world impact." /></a><br>
 <img src="./cards/heatmap.svg" width="100%" alt="Rudraksh's contribution graph, in blue, refreshed daily" /><br>
 <img src="./cards/activity.svg" width="100%" alt="Contributions in the last 12 months, by month, with streak and busiest day" /><br>
 <a href="https://rudraksh-framer.vercel.app/work/index.html"><img src="./cards/build.svg" width="33.333%" alt="BUILD: 4 projects" /></a><a href="https://rudraksh-framer.vercel.app/"><img src="./cards/brand.svg" width="33.333%" alt="DESIGN: 4 principles" /></a><a href="https://rudraksh-framer.vercel.app/blog/index.html"><img src="./cards/learn.svg" width="33.333%" alt="LEARN: 3 areas" /></a><br>
