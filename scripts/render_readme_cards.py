@@ -172,15 +172,15 @@ def hero():
 <rect width="{W}" height="{h}" rx="14" fill="{PAPER}"/>
 <g class="f" {d(0)}>
   <rect class="live" x="48" y="49" width="8" height="8" rx="2" fill="{TECH}"/>
-  <text x="66" y="57" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{MUTED}">CSE STUDENT  /  FULL-STACK DEVELOPER</text>
+  <text x="66" y="57" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{MUTED}">DATA SCIENCE STUDENT  /  FULL-STACK DEVELOPER</text>
 </g>
 <text class="r" {d(0.15)} x="44" y="190" font-family="{SERIF}" font-size="116" letter-spacing="-2.5" fill="{INK}">Rudraksh</text>
 <text class="r" {d(0.3)} x="44" y="290" font-family="{SERIF}" font-style="italic" font-size="116" letter-spacing="-2.5" fill="url(#shine)">Kottalwar</text>
 <g class="r" {d(0.55)}>
-  {text_lines(48, 338, ["CSE student and developer in India.", "Building web, Android, and AI since 2023."], 27, f'font-family="{SANS}" font-size="18" fill="{INK_SOFT}"')}
+  {text_lines(48, 338, ["Data Science student and developer in India.", "Building web, Android, and AI since 2023."], 27, f'font-family="{SANS}" font-size="18" fill="{INK_SOFT}"')}
 </g>
 <g class="f" {d(0.8)}>
-  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">rudraksh-framer.vercel.app</text>
+  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">rudraksh.tech</text>
   <text class="nu" x="186" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
 </g>
 <g transform="translate(520 46) scale({s}) translate(-20 -37)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
@@ -188,7 +188,7 @@ def hero():
 </g>
 """
     write("hero.svg", svg(W, h, body, ["serif", "serif-i", "sans", "mono"],
-                          "Rudraksh Kottalwar. CSE student and full-stack developer in India. I build modern web apps, Android apps and AI-powered products with real-world impact."))
+                          "Rudraksh Kottalwar. Data Science student and full-stack developer in India. I build modern web apps, Android apps and AI-powered products with real-world impact."))
 
 
 # ---- 2 · world tiles ----------------------------------------------------------
